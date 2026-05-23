@@ -1,0 +1,28 @@
+fileFormatVersion: 2
+guid: 0836bca9957ed2844a8f3d29c5f0cc79
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - entityData: {fileID: 11400000, guid: 8155ab1b3f407104caead8017f034926, type: 2}
+  - wallCheck: {instanceID: 0}
+  - ledgeCheck: {instanceID: 0}
+  - playerCheck: {instanceID: 0}
+  - groundCheck: {instanceID: 0}
+  - ceilingCheck: {instanceID: 0}
+  - idleStateData: {fileID: 11400000, guid: 96dbf84b2c15ca641b3a6ae0fd76eee3, type: 2}
+  - moveStateData: {fileID: 11400000, guid: 38c3807c5cd59cd41a62e77440f2106a, type: 2}
+  - playerDetectedData: {fileID: 11400000, guid: 8b78117814e8c3c4486e2dd4b3109d1d, type: 2}
+  - chargeStateData: {fileID: 11400000, guid: c91f0b0fbd42587488270a08a02a4fa4, type: 2}
+  - lookForPlayerStateData: {fileID: 11400000, guid: a262124fe71f7594496c330179c8c8d7, type: 2}
+  - meleeAttackStateData: {fileID: 11400000, guid: 049a86b4990aa644b9ab065c84158bac, type: 2}
+  - rangedAttackStateData: {fileID: 11400000, guid: 1e11daa9b0423d3408a0d30656de009c, type: 2}
+  - stunStateData: {fileID: 11400000, guid: ebe9c662b96e36341bbf99f8bf4b239a, type: 2}
+  - deadStateData: {fileID: 11400000, guid: 1dc63b41ca8fe9742b693c0080129045, type: 2}
+  - meleeAttackPosition: {instanceID: 0}
+  - rangedAttackPosition: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

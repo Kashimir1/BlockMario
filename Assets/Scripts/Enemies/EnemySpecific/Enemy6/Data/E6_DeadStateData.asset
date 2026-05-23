@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e857e594d4642f9458c1c0764b238db2, type: 3}
+  m_Name: E6_DeadStateData
+  m_EditorClassIdentifier: 
+  deathChunkParticle: {fileID: 7584362049622655584, guid: fa77d7fb3a48d8041adf202234f0aa67, type: 3}
+  deathBloodParticle: {fileID: 3726718688686279566, guid: d91ecb071d0a38341ab69d6669a7faa4, type: 3}

@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - LevelChanger
+  - CameraFollowObject
+  - Gate
+  - Core
+  - PlayerCore
+  - Damageable
+  - NPC
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Damageable
+  - Dead
+  - Player
+  - Core
+  - Enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3415486563
+    locked: 0
+  - name: Middleground
+    uniqueID: 3800165001
+    locked: 0
+  - name: Projectiles
+    uniqueID: 2406811275
+    locked: 0
+  - name: ParticlesBehind
+    uniqueID: 1501306979
+    locked: 0
+  - name: Enemy
+    uniqueID: 3161592143
+    locked: 0
+  - name: Player
+    uniqueID: 4279369997
+    locked: 0
+  - name: ParticlesFront
+    uniqueID: 1663580273
+    locked: 0
+  - name: Platforms
+    uniqueID: 2934291455
+    locked: 0
+  - name: SecretDoors
+    uniqueID: 1109812993
+    locked: 0
+  - name: Decoration
+    uniqueID: 1164523047
+    locked: 0
+  - name: CameraSortingLayer
+    uniqueID: 3304904859
+    locked: 0

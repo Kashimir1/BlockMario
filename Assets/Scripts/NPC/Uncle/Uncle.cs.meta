@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 32aae7c6e0b98284c887105c8edb6ec2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - entityData: {instanceID: 0}
+  - wallCheck: {instanceID: 0}
+  - ledgeCheck: {instanceID: 0}
+  - playerCheck: {instanceID: 0}
+  - groundCheck: {instanceID: 0}
+  - idleStateData: {fileID: 11400000, guid: ae78df6537da12049b050c692b6414b6, type: 2}
+  - moveStateData: {fileID: 11400000, guid: 84e5a5d6a8acc4841bc94b2120ef715a, type: 2}
+  - playerDetectedData: {fileID: 11400000, guid: f1ecd2eec8cc20f4f92fbcfbe971b644, type: 2}
+  - meleeAttackPosition: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

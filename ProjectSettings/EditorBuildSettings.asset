@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/House.unity
+    guid: e059dafdbfc2f5641b53734ef8e06c42
+  - enabled: 1
+    path: Assets/Scenes/Ruins1.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Cave1.unity
+    guid: 96472c6e92fb1664fa2cc52e72574216
+  - enabled: 1
+    path: Assets/Scenes/Cave2.unity
+    guid: 70dab8cbbe6e6844a906dae79000bf6f
+  - enabled: 1
+    path: Assets/Scenes/Cave3.unity
+    guid: 051906514531e86488fb9529e72ab745
+  - enabled: 1
+    path: Assets/Scenes/Cave4.unity
+    guid: 5c4f30c1064dcff4083130e5535da173
+  - enabled: 1
+    path: Assets/Scenes/Ruins2.unity
+    guid: c89b4a638c30af64fb691895e1fe7846
+  - enabled: 1
+    path: Assets/Scenes/Ruins3.unity
+    guid: aeffa02aedd90fb4fbc6fdbe0f82a53b
+  - enabled: 1
+    path: Assets/Scenes/Ruins4.unity
+    guid: 05ad21d47c6f596409d04120f07674ca
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: 785e0427f69c3634c8068e247dadc9e7
+  - enabled: 1
+    path: Assets/Scenes/Hill2.unity
+    guid: 7f9e261c6efd440468cf64d5bbfa572c
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: e99475cffcf4def4a8bb558770ba74c3
+  m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: 139f97aa7d5729b4a9b4a0a829534734, type: 2}

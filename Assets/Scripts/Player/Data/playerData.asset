@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa7c0455e1d410649a05aa12078a7c9d, type: 3}
+  m_Name: playerData
+  m_EditorClassIdentifier: 
+  movementVelocity: 10
+  jumpVelocity: 20
+  amountOfJumps: 1
+  wallJump: 1
+  wallJumpVelocity: 20
+  wallJumpTime: 0.4
+  wallJumpAngle: {x: 1, y: 2}
+  coyoteTime: 0.2
+  variableJumpHeightMultiplier: 0.5
+  wallSlideVelocity: 3
+  wallClimbVelocity: 3
+  startOffset: {x: 0.45, y: 0.33}
+  stopOffset: {x: 0.45, y: 1.5}
+  lowStopOffset: {x: 0.45, y: 1.5}
+  dash: 1
+  dashCooldown: 0.5
+  dashTime: 0.15
+  dashVelocityX: 26
+  dashVelocityY: 1
+  drag: 10
+  distBetweenAfterImages: 0.5
+  crouchMovementVelocity: 3
+  crouchColliderHeight: 2
+  standColliderHeight: 3.4
+  attackMovementVelocity: 2
+  attackDamage: 10
+  attackKnockbackStr: 40
+  attackKnockbackAng: {x: 1, y: 1}
+  maxHealth: 30
+  invuTime: 1
+  hitParticle: {fileID: 3372208956713680922, guid: cf9c1ffae2f97d448b459870424b08fe, type: 3}
